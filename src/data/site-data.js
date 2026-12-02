@@ -41,8 +41,8 @@ export const contacts = [
     key: 'email',
     external: false,
     name: { en: 'Email', zh: '邮箱' },
-    handle: 'starfield.zhu@gmail.com',
-    url: 'mailto:starfield.zhu@gmail.com',
+    handle: 'starfield.zhu.2b@gmail.com',
+    url: 'mailto:starfield.zhu.2b@gmail.com',
   },
   {
     key: 'linkedin',
